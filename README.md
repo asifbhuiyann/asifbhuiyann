@@ -19,13 +19,6 @@
 </p>
 -->
 
-<p align="center">
-  <a href="https://github.com/asifbhuiyann" target="_blank">
-    <img src="https://img.shields.io/github/followers/asifbhuiyann?style=flat-square&logo=github&label=Followers&color=181717" alt="GitHub followers" />
-    <img src="https://img.shields.io/github/stars/asifbhuiyann?style=flat-square&logo=github&label=Stars&color=181717" alt="GitHub stars" />
-  </a>
-</p>
-
 <br/>
 
 <h3 align="center">About Me</h3>
