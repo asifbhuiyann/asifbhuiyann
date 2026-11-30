@@ -11,9 +11,18 @@
   <img src="https://img.shields.io/badge/Projects_Completed-30+-2EA44F?style=for-the-badge" alt="Over 30 projects completed" />
 </p>
 
+<!--
 <p align="center">
   <a href="https://github.com/asifbhuiyann" target="_blank">
     <img src="https://github-widgetbox.vercel.app/api/profile?username=asifbhuiyann&data=followers,repositories,stars,commits&theme=dark" alt="Asif Bhuiyan's GitHub overview" width="90%" />
+  </a>
+</p>
+-->
+
+<p align="center">
+  <a href="https://github.com/asifbhuiyann" target="_blank">
+    <img src="https://img.shields.io/github/followers/asifbhuiyann?style=flat-square&logo=github&label=Followers&color=181717" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/stars/asifbhuiyann?style=flat-square&logo=github&label=Stars&color=181717" alt="GitHub stars" />
   </a>
 </p>
 
