@@ -98,10 +98,10 @@
   <a href="mailto:getconnectwithasif@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/" target="_blank">
+  <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.facebook.com/aasifbhuiyan" target="_blank">
+  <a href="https://www.facebook.com/aasifbhuiyan">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
 </p>
@@ -153,31 +153,35 @@
 <h3 align="center">Contribution Activity</h3>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=asifbhuiyann&theme=tokyo-night&hide_border=true&area=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity" />
+  <a href="https://github.com/asifbhuiyann">
+    <img width="98%" src="https://ghchart.rshah.org/7aa2f7/asifbhuiyann" alt="GitHub Contribution Calendar" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/asifbhuiyann#year-list">
+    View Full Contribution History
+  </a>
 </p>
 
 <br/>
 
 <!-- ================= GITHUB ACHIEVEMENTS ================= -->
 
-<h3 align="center">GitHub Achievements</h3>
+<h3 align="center">GitHub Achievements &amp; Milestones</h3>
 
 <p align="center">
-  <img width="98%" src="https://github-profile-trophy.vercel.app/?username=asifbhuiyann&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Achievements" />
+  <img src="https://img.shields.io/github/followers/asifbhuiyann?style=for-the-badge&color=7aa2f7&label=FOLLOWERS&logo=github&logoColor=white" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/asifbhuiyann?style=for-the-badge&color=e0af68&label=TOTAL+STARS&logo=github&logoColor=white" alt="GitHub Stars" />
 </p>
 
-<br/>
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-<h3 align="center">Contribution Snake</h3>
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asifbhuiyann/asifbhuiyann/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/asifbhuiyann/asifbhuiyann/output/github-contribution-grid-snake.svg" />
-    <img width="98%" src="https://raw.githubusercontent.com/asifbhuiyann/asifbhuiyann/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-  </picture>
+  <a href="https://github.com/asifbhuiyann?tab=achievements">
+    <img src="https://img.shields.io/badge/View_GitHub_Achievements-7aa2f7?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Achievements" />
+  </a>
+  <a href="https://github.com/asifbhuiyann?tab=repositories">
+    <img src="https://img.shields.io/badge/View_Repositories-9ece6a?style=for-the-badge&logo=github&logoColor=white" alt="View Repositories" />
+  </a>
 </p>
 
 <br/>
@@ -186,6 +190,4 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=asifbhuiyann&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/asifbhuiyann?style=for-the-badge&color=00A1E0&label=FOLLOWERS&logo=github" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/asifbhuiyann?style=for-the-badge&color=FFD700&label=TOTAL+STARS&logo=github" alt="GitHub Stars" />
 </p>
