@@ -7,12 +7,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Salesforce_Development-~2_Years-00A1E0?style=for-the-badge" alt="Almost 2 years of Salesforce development" />
-  <img src="https://img.shields.io/badge/Web_Development-2+_Years-0A66C2?style=for-the-badge" alt="Over 2 years of web development" />
-  <img src="https://img.shields.io/badge/Projects_Completed-30+-2EA44F?style=for-the-badge" alt="Over 30 projects completed" />
+  <img src="https://img.shields.io/badge/Salesforce_Development-~2_Years-00A1E0?style=for-the-badge" alt="Salesforce Development" />
+  <img src="https://img.shields.io/badge/Web_Development-2+_Years-0A66C2?style=for-the-badge" alt="Web Development" />
+  <img src="https://img.shields.io/badge/Projects_Completed-30+-2EA44F?style=for-the-badge" alt="Projects Completed" />
 </p>
 
 <br/>
+
+<!-- ================= ABOUT ME ================= -->
 
 <h3 align="center">About Me</h3>
 
@@ -24,6 +26,8 @@
 </p>
 
 <br/>
+
+<!-- ================= SALESFORCE EXPERTISE ================= -->
 
 <h3 align="center">Salesforce Expertise</h3>
 
@@ -41,17 +45,19 @@
   <img src="https://img.shields.io/badge/Copado-00A1E0?style=for-the-badge&logoColor=white" alt="Copado" />
 </p>
 
-- **Development:** Apex classes and test classes, user-friendly Lightning Web Components, Aura components and Visualforce pages
-- **Data & Queries:** Efficient SOQL for data retrieval and search optimization
-- **Automation:** Business processes with Flows, Validation Rules, Workflows and Approval Processes
-- **Org Management:** Sales Cloud and Service Cloud orgs, with custom Objects, Fields, Page Layouts and Record Types
-- **Security:** Profiles, Roles and Permission Sets for secure access control
-- **Data Migration:** Data Loader and Import Wizard, including data transformation and validation
-- **Analytics:** Reports and Dashboards for data analysis and business insights
-- **Quality & Performance:** Debugging with logs and governor limit handling
-- **DevOps:** Copado for deployments, version control and CI/CD pipeline management
+- **Development:** Apex classes and test classes, user-friendly Lightning Web Components, Aura components and Visualforce pages.
+- **Data & Queries:** Efficient SOQL for data retrieval and search optimization.
+- **Automation:** Business processes with Flows, Validation Rules, Workflows and Approval Processes.
+- **Org Management:** Sales Cloud and Service Cloud orgs, with custom Objects, Fields, Page Layouts and Record Types.
+- **Security:** Profiles, Roles and Permission Sets for secure access control.
+- **Data Migration:** Data Loader and Import Wizard, including data transformation and validation.
+- **Analytics:** Reports and Dashboards for data analysis and business insights.
+- **Quality & Performance:** Debugging with logs and governor limit handling.
+- **DevOps:** Copado for deployments, version control and CI/CD pipeline management.
 
 <br/>
+
+<!-- ================= WEB DEVELOPMENT ================= -->
 
 <h3 align="center">Web Development</h3>
 
@@ -70,6 +76,8 @@
 
 <br/>
 
+<!-- ================= TOOLS ================= -->
+
 <h3 align="center">Tools &amp; Project Management</h3>
 
 <p align="center">
@@ -82,10 +90,12 @@
 
 <br/>
 
+<!-- ================= CONNECT WITH ME ================= -->
+
 <h3 align="center">Connect With Me</h3>
 
 <p align="center">
-  <a href="mailto:getconnectwithasif@gmail.com" target="_blank">
+  <a href="mailto:getconnectwithasif@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/" target="_blank">
@@ -98,27 +108,84 @@
 
 <br/>
 
-<h3 align="center">GitHub Stats</h3>
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+<h2 align="center">GitHub Analytics</h2>
+
+<!-- GitHub Overview and Most Used Languages -->
 
 <p align="center">
-  <a href="https://github.com/asifbhuiyann">
-    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asifbhuiyann&theme=tokyonight" alt="Most Used Languages" />
-    <img height="170" src="https://streak-stats.demolab.com?user=asifbhuiyann&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub Streak" />
-  </a>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=asifbhuiyann&theme=tokyonight" alt="GitHub Overview" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asifbhuiyann&theme=tokyonight" alt="Most Used Languages" />
+</p>
+
+<!-- Languages by Commits and Productive Time -->
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=asifbhuiyann&theme=tokyonight" alt="Languages by Commits" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=asifbhuiyann&theme=tokyonight&utcOffset=6" alt="Productive Time" />
 </p>
 
 <br/>
 
-<h3 align="center">GitHub Contribution Activity</h3>
+<!-- ================= CONTRIBUTION STREAK ================= -->
+
+<h3 align="center">Contribution Streak</h3>
 
 <p align="center">
-  <a href="https://github.com/asifbhuiyann">
-    <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asifbhuiyann&theme=tokyonight" alt="GitHub Contribution Activity" />
-  </a>
+  <img width="75%" src="https://streak-stats.demolab.com?user=asifbhuiyann&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <br/>
+
+<!-- ================= CONTRIBUTION SUMMARY ================= -->
+
+<h3 align="center">Contribution Summary</h3>
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asifbhuiyann&theme=tokyonight" alt="GitHub Contribution Summary" />
+</p>
+
+<br/>
+
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
+
+<h3 align="center">Contribution Activity</h3>
+
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=asifbhuiyann&theme=tokyo-night&hide_border=true&area=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity" />
+</p>
+
+<br/>
+
+<!-- ================= GITHUB ACHIEVEMENTS ================= -->
+
+<h3 align="center">GitHub Achievements</h3>
+
+<p align="center">
+  <img width="98%" src="https://github-profile-trophy.vercel.app/?username=asifbhuiyann&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Achievements" />
+</p>
+
+<br/>
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+<h3 align="center">Contribution Snake</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asifbhuiyann/asifbhuiyann/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/asifbhuiyann/asifbhuiyann/output/github-contribution-grid-snake.svg" />
+    <img width="98%" src="https://raw.githubusercontent.com/asifbhuiyann/asifbhuiyann/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  </picture>
+</p>
+
+<br/>
+
+<!-- ================= PROFILE STATISTICS ================= -->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=asifbhuiyann&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/asifbhuiyann?style=for-the-badge&color=00A1E0&label=FOLLOWERS&logo=github" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/asifbhuiyann?style=for-the-badge&color=FFD700&label=TOTAL+STARS&logo=github" alt="GitHub Stars" />
 </p>
