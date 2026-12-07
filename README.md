@@ -7,59 +7,60 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Salesforce_Development-~2_Years-00A1E0?style=for-the-badge" alt="Salesforce Development" />
-  <img src="https://img.shields.io/badge/Web_Development-2+_Years-0A66C2?style=for-the-badge" alt="Web Development" />
-  <img src="https://img.shields.io/badge/Projects_Completed-30+-2EA44F?style=for-the-badge" alt="Projects Completed" />
+  <img src="https://img.shields.io/badge/Salesforce_Development-~2_Years-00A1E0?style=flat-square" alt="Salesforce Development" />
+  <img src="https://img.shields.io/badge/Web_Development-2+_Years-0A66C2?style=flat-square" alt="Web Development" />
+  <img src="https://img.shields.io/badge/Projects_Completed-30+-2EA44F?style=flat-square" alt="Projects Completed" />
 </p>
 
-<br/>
+---
 
 <!-- ================= ABOUT ME ================= -->
 
-<h3 align="center">About Me</h3>
+<h2 align="center">About Me</h2>
 
 <p align="center">
-  I hold a Bachelor's in Computer Science and Engineering from North South University, Bangladesh.<br/>
-  I'm a dedicated, fast learner with almost 2 years of experience as a Salesforce Developer<br/>
-  and over 2 years as a Web Developer, backed by a strong programming foundation in Java.<br/>
-  Across 30+ academic and personal projects, I've sharpened my technical and problem-solving skills.
+  I hold a Bachelor's degree in Computer Science and Engineering from North South University, Bangladesh.
+  I am a dedicated Salesforce and Web Developer with almost 2 years of Salesforce development experience
+  and over 2 years of web development experience, backed by a strong programming foundation in Java.
+  Through 30+ academic and personal projects, I have strengthened my technical, analytical,
+  and problem-solving skills.
 </p>
 
-<br/>
+---
 
 <!-- ================= SALESFORCE EXPERTISE ================= -->
 
-<h3 align="center">Salesforce Expertise</h3>
+<h2 align="center">Salesforce Expertise</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Apex-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Apex" />
-  <img src="https://img.shields.io/badge/Lightning_Web_Components-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Lightning Web Components" />
-  <img src="https://img.shields.io/badge/Aura-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Aura Components" />
-  <img src="https://img.shields.io/badge/Visualforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Visualforce" />
-  <img src="https://img.shields.io/badge/SOQL-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="SOQL" />
-  <img src="https://img.shields.io/badge/Flows-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce Flows" />
-  <img src="https://img.shields.io/badge/Sales_Cloud-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Sales Cloud" />
-  <img src="https://img.shields.io/badge/Service_Cloud-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Service Cloud" />
-  <img src="https://img.shields.io/badge/Data_Loader-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Data Loader" />
-  <img src="https://img.shields.io/badge/Reports_%26_Dashboards-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Reports and Dashboards" />
-  <img src="https://img.shields.io/badge/Copado-00A1E0?style=for-the-badge&logoColor=white" alt="Copado" />
+  <img src="https://img.shields.io/badge/Apex-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Apex" />
+  <img src="https://img.shields.io/badge/Lightning_Web_Components-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Lightning Web Components" />
+  <img src="https://img.shields.io/badge/Aura-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Aura Components" />
+  <img src="https://img.shields.io/badge/Visualforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Visualforce" />
+  <img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="SOQL" />
+  <img src="https://img.shields.io/badge/Flows-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce Flows" />
+  <img src="https://img.shields.io/badge/Sales_Cloud-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Sales Cloud" />
+  <img src="https://img.shields.io/badge/Service_Cloud-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Service Cloud" />
+  <img src="https://img.shields.io/badge/Data_Loader-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Data Loader" />
+  <img src="https://img.shields.io/badge/Reports_%26_Dashboards-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Reports and Dashboards" />
+  <img src="https://img.shields.io/badge/Copado-00A1E0?style=flat-square" alt="Copado" />
 </p>
 
-- **Development:** Apex classes and test classes, user-friendly Lightning Web Components, Aura components and Visualforce pages.
-- **Data & Queries:** Efficient SOQL for data retrieval and search optimization.
-- **Automation:** Business processes with Flows, Validation Rules, Workflows and Approval Processes.
-- **Org Management:** Sales Cloud and Service Cloud orgs, with custom Objects, Fields, Page Layouts and Record Types.
-- **Security:** Profiles, Roles and Permission Sets for secure access control.
-- **Data Migration:** Data Loader and Import Wizard, including data transformation and validation.
-- **Analytics:** Reports and Dashboards for data analysis and business insights.
-- **Quality & Performance:** Debugging with logs and governor limit handling.
-- **DevOps:** Copado for deployments, version control and CI/CD pipeline management.
+- **Development:** Apex classes, test classes, Lightning Web Components (LWC), Aura Components, and Visualforce Pages.
+- **Data & Queries:** Efficient SOQL queries, data retrieval, and query optimization.
+- **Automation:** Salesforce Flows, Validation Rules, Workflow Rules, and Approval Processes.
+- **Org Management:** Sales Cloud, Service Cloud, Custom Objects, Fields, Page Layouts, and Record Types.
+- **Security:** Profiles, Roles, Permission Sets, and secure access management.
+- **Data Migration:** Data Loader, Data Import Wizard, data transformation, and validation.
+- **Analytics:** Reports and Dashboards for business intelligence and data analysis.
+- **Quality & Performance:** Debugging, test coverage, and governor limit management.
+- **DevOps:** Copado, version control, deployments, and CI/CD pipeline management.
 
-<br/>
+---
 
 <!-- ================= WEB DEVELOPMENT ================= -->
 
-<h3 align="center">Web Development</h3>
+<h2 align="center">Web Development</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
@@ -74,11 +75,11 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
-<br/>
+---
 
-<!-- ================= TOOLS ================= -->
+<!-- ================= TOOLS AND TECHNOLOGIES ================= -->
 
-<h3 align="center">Tools &amp; Project Management</h3>
+<h2 align="center">Tools &amp; Technologies</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
@@ -88,25 +89,7 @@
   <img src="https://img.shields.io/badge/Monday.com-FF3D57?style=flat-square" alt="Monday.com" />
 </p>
 
-<br/>
-
-<!-- ================= CONNECT WITH ME ================= -->
-
-<h3 align="center">Connect With Me</h3>
-
-<p align="center">
-  <a href="mailto:getconnectwithasif@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/aasifbhuiyan">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-</p>
-
-<br/>
+---
 
 <!-- ================= GITHUB ANALYTICS ================= -->
 
@@ -119,75 +102,26 @@
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asifbhuiyann&theme=tokyonight" alt="Most Used Languages" />
 </p>
 
-<!-- Languages by Commits and Productive Time -->
+<!-- Contribution Summary -->
 
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=asifbhuiyann&theme=tokyonight" alt="Languages by Commits" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=asifbhuiyann&theme=tokyonight&utcOffset=6" alt="Productive Time" />
+  <img width="97%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asifbhuiyann&theme=tokyonight" alt="GitHub Contribution Summary" />
 </p>
 
-<br/>
+---
 
-<!-- ================= CONTRIBUTION STREAK ================= -->
+<!-- ================= CONNECT WITH ME ================= -->
 
-<h3 align="center">Contribution Streak</h3>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=asifbhuiyann&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<br/>
-
-<!-- ================= CONTRIBUTION SUMMARY ================= -->
-
-<h3 align="center">Contribution Summary</h3>
+<h2 align="center">Connect With Me</h2>
 
 <p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asifbhuiyann&theme=tokyonight" alt="GitHub Contribution Summary" />
-</p>
-
-<br/>
-
-<!-- ================= CONTRIBUTION ACTIVITY ================= -->
-
-<h3 align="center">Contribution Activity</h3>
-
-<p align="center">
-  <a href="https://github.com/asifbhuiyann">
-    <img width="98%" src="https://ghchart.rshah.org/7aa2f7/asifbhuiyann" alt="GitHub Contribution Calendar" />
+  <a href="mailto:getconnectwithasif@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/asifbhuiyann#year-list">
-    View Full Contribution History
+  <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p>
-
-<br/>
-
-<!-- ================= GITHUB ACHIEVEMENTS ================= -->
-
-<h3 align="center">GitHub Achievements &amp; Milestones</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/asifbhuiyann?style=for-the-badge&color=7aa2f7&label=FOLLOWERS&logo=github&logoColor=white" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/asifbhuiyann?style=for-the-badge&color=e0af68&label=TOTAL+STARS&logo=github&logoColor=white" alt="GitHub Stars" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/asifbhuiyann?tab=achievements">
-    <img src="https://img.shields.io/badge/View_GitHub_Achievements-7aa2f7?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Achievements" />
+  <a href="https://www.facebook.com/aasifbhuiyan">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-  <a href="https://github.com/asifbhuiyann?tab=repositories">
-    <img src="https://img.shields.io/badge/View_Repositories-9ece6a?style=for-the-badge&logo=github&logoColor=white" alt="View Repositories" />
-  </a>
-</p>
-
-<br/>
-
-<!-- ================= PROFILE STATISTICS ================= -->
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=asifbhuiyann&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
