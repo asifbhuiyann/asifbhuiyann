@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi, I'm Asif Bhuiyan</h1>
 
 <p align="center">
@@ -10,14 +11,6 @@
   <img src="https://img.shields.io/badge/Web_Development-2+_Years-0A66C2?style=for-the-badge" alt="Over 2 years of web development" />
   <img src="https://img.shields.io/badge/Projects_Completed-30+-2EA44F?style=for-the-badge" alt="Over 30 projects completed" />
 </p>
-
-<!--
-<p align="center">
-  <a href="https://github.com/asifbhuiyann" target="_blank">
-    <img src="https://github-widgetbox.vercel.app/api/profile?username=asifbhuiyann&data=followers,repositories,stars,commits&theme=dark" alt="Asif Bhuiyan's GitHub overview" width="90%" />
-  </a>
-</p>
--->
 
 <br/>
 
@@ -44,18 +37,18 @@
   <img src="https://img.shields.io/badge/Sales_Cloud-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Sales Cloud" />
   <img src="https://img.shields.io/badge/Service_Cloud-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Service Cloud" />
   <img src="https://img.shields.io/badge/Data_Loader-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Data Loader" />
-  <img src="https://img.shields.io/badge/Reports_&_Dashboards-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Reports and Dashboards" />
+  <img src="https://img.shields.io/badge/Reports_%26_Dashboards-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Reports and Dashboards" />
   <img src="https://img.shields.io/badge/Copado-00A1E0?style=for-the-badge&logoColor=white" alt="Copado" />
 </p>
 
 - **Development:** Apex classes and test classes, user-friendly Lightning Web Components, Aura components and Visualforce pages
-- **Data & Queries:** efficient SOQL for data retrieval and search optimization
-- **Automation:** business processes with Flows, Validation Rules, Workflows and Approval Processes
+- **Data & Queries:** Efficient SOQL for data retrieval and search optimization
+- **Automation:** Business processes with Flows, Validation Rules, Workflows and Approval Processes
 - **Org Management:** Sales Cloud and Service Cloud orgs, with custom Objects, Fields, Page Layouts and Record Types
 - **Security:** Profiles, Roles and Permission Sets for secure access control
 - **Data Migration:** Data Loader and Import Wizard, including data transformation and validation
 - **Analytics:** Reports and Dashboards for data analysis and business insights
-- **Quality & Performance:** debugging with logs and governor limit handling
+- **Quality & Performance:** Debugging with logs and governor limit handling
 - **DevOps:** Copado for deployments, version control and CI/CD pipeline management
 
 <br/>
@@ -75,6 +68,8 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 </p>
 
+<br/>
+
 <h3 align="center">Tools &amp; Project Management</h3>
 
 <p align="center">
@@ -90,12 +85,15 @@
 <h3 align="center">Connect With Me</h3>
 
 <p align="center">
-  <a href="mailto:getconnectwithasif@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://sites.google.com/view/asifbhuiyan" target="_blank"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://twitter.com/asif__bhuiyan" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
-  <a href="https://www.facebook.com/aasifbhuiyan" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://discordapp.com/users/asifbhuiyann" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="mailto:getconnectwithasif@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.facebook.com/aasifbhuiyan" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
 </p>
 
 <br/>
@@ -104,11 +102,23 @@
 
 <p align="center">
   <a href="https://github.com/asifbhuiyann">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asifbhuiyann&layout=compact&theme=tokyonight&hide_border=true&disable_animations=true" alt="Most used languages" />
-    <img height="170" src="https://streak-stats.demolab.com?user=asifbhuiyann&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub streak" />
+    <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asifbhuiyann&theme=tokyonight" alt="Most Used Languages" />
+    <img height="170" src="https://streak-stats.demolab.com?user=asifbhuiyann&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub Streak" />
   </a>
 </p>
 
+<br/>
+
+<h3 align="center">GitHub Contribution Activity</h3>
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=asifbhuiyann&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/asifbhuiyann">
+    <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asifbhuiyann&theme=tokyonight" alt="GitHub Contribution Activity" />
+  </a>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=asifbhuiyann&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
