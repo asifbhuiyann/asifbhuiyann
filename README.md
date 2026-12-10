@@ -26,6 +26,22 @@
   and problem-solving skills.
 </p>
 
+<!-- ================= CONNECT WITH ME ================= -->
+
+<h2 align="center">Connect With Me</h2>
+
+<p align="center">
+  <a href="mailto:getconnectwithasif@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.facebook.com/aasifbhuiyan">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+</p>
+
 ---
 
 <!-- ================= SALESFORCE EXPERTISE ================= -->
@@ -110,18 +126,4 @@
 
 ---
 
-<!-- ================= CONNECT WITH ME ================= -->
 
-<h2 align="center">Connect With Me</h2>
-
-<p align="center">
-  <a href="mailto:getconnectwithasif@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/asif-bhuiyan-a1b701202/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/aasifbhuiyan">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-</p>
