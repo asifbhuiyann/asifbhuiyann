@@ -26,6 +26,8 @@
   and problem-solving skills.
 </p>
 
+---
+
 <!-- ================= CONNECT WITH ME ================= -->
 
 <h2 align="center">Connect With Me</h2>
